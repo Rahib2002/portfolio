@@ -123,6 +123,24 @@ body.dark-mode {
   margin-bottom: 1rem;
 }
 
+
+
+.profile-circle {
+  width: 320px;
+  height: 320px;
+  overflow: hidden;
+  position: relative;
+}
+
+.profile-img {
+  position: absolute;
+  width: 100%;
+  height: 120%; /* Make image taller to shift visible area */
+  object-fit: cover;
+  object-position: center -20%; /* Negative value moves image up */
+  top: -20%; /* Adjust this to hide watermark */
+}
+
 @media (min-width: 768px) {
   .hero-title {
     font-size: 4rem;

@@ -33,14 +33,14 @@ function showToast(message) {
 
 // Resume Button
 document.getElementById('resumeBtn').addEventListener('click', (e) => {
-  e.preventDefault();
-  showToast('📄 Resume download started (demo)');
+  showToast('📄 Opening resume...');
+
 });
 
 // Contact Form
 document.getElementById('contactForm').addEventListener('submit', (e) => {
   e.preventDefault();
-  showToast('✉️ Message sent (demo — thanks!)');
+  showToast('✉️ Message sent (thanks!)');
   e.target.reset();
 });
 
